@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pone.0212205",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001053",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001053",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "47.02 MB (30 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 6-month-old infants listening to vocal emotion stimuli (angry, happy, neutral), collected to examine whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience (Zhao et al., PLOS ONE 2019). Data are provided in BIDS format with continuous-wave measurements at two wavelengths (780 and 850 nm) over bilateral regions. Note that trial-level emotion condition logs and the mapping between original participant IDs and the imed file IDs are not present in the source deposit; only recording-level sync markers are preserved. The original report describes 29 infants, while subject labels in the BIDS dataset run from sub-01 to sub-58 following the source filenames, so the label range should not be read as the participant count.",
+  "methods_description": "Recordings used a UCL Biomedical Optics Research Laboratory NTS continuous-wave fNIRS system sampling at 10 Hz with 780 nm and 850 nm wavelengths. Each hemisphere had 6 sources and 2 detectors, giving 24 active source-detector pairs and 48 CW amplitude channels across both wavelengths. Source text exports were converted to SNIRF.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "vocal emotion"
+    },
+    {
+      "term": "mother-infant relationship"
+    },
+    {
+      "term": "auditory processing"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Infant",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Mother-Child Relations",
+      "subject_scheme": "MeSH"
+    }
+  ],
+  "source_hash": "47a3590407c91659d18c65d335218346b5099509cca235266db7a97c9006a6b3"
+}
