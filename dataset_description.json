@@ -1,0 +1,23 @@
+{
+  "Name": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/collections/_/4416896"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The UK National Health Service ethics committee approved the study (ref: 15/NW/0684), and mothers provided consent for their infant’s involvement. (pmc_html:PMC6392422 (doi:10.1371/journal.pone.0212205))"
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/collections/_/4416896",
+    "https://doi.org/10.1371/journal.pone.0212205"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
