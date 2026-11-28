@@ -4,7 +4,11 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)"
+    "Chen Zhao",
+    "Georgia Chronaki",
+    "Ingo Schiessl",
+    "Ming Wai Wan",
+    "Kathryn M. Abel"
   ],
   "SourceDatasets": [
     {
