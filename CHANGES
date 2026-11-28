@@ -1,1 +1,4 @@
+1.0.1 2026-11-28
+  - README rewritten from the source. The channel, detector and wavelength mapping is now described as the converter's interpretation of an undocumented text export, not as a fact from the source.
+  - ReferencesAndLinks completed with the supporting-dataset DOI.
 1.0.0 2026-11-27 Initial BIDS conversion of UCL-NTS text exports to SNIRF.

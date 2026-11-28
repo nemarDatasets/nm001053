@@ -18,11 +18,12 @@
   ],
   "Version": "1.0.0",
   "EthicsApprovals": [
-    "The UK National Health Service ethics committee approved the study (ref: 15/NW/0684), and mothers provided consent for their infant’s involvement. (pmc_html:PMC6392422 (doi:10.1371/journal.pone.0212205))"
+    "The UK National Health Service ethics committee approved the study (ref: 15/NW/0684), and mothers provided consent for their infant's involvement. (Zhao et al. 2019, PLOS ONE, doi:10.1371/journal.pone.0212205, Methods; Europe PMC PMC6392422)"
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0212205.s001",
     "https://figshare.com/collections/_/4416896",
     "https://doi.org/10.1371/journal.pone.0212205"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the paper and its supporting dataset (doi:10.1371/journal.pone.0212205; doi:10.1371/journal.pone.0212205.s001)."
 }
