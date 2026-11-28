@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 6-month-old infants, collected to study neural sensitivity to vocal emotion (angry, happy, neutral) in relation to mother-infant relational experience. Data were acquired with a continuous-wave fNIRS system at two wavelengths over bilateral temporal regions and are provided in SNIRF format within a BIDS structure.",
-  "methods_description": "Recordings used a UCL Biomedical Optics Research Laboratory NTS continuous-wave fNIRS system sampling at 10 Hz with 780 nm and 850 nm wavelengths. Each hemisphere had 6 sources and 2 detectors, giving 24 source-detector pairs and 48 CW amplitude channels. Source text exports were converted to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 29 six-month-old infants, collected to examine whether infant neural sensitivity to vocal emotion (angry, happy, neutral) is associated with mother-infant relational experience. The data are raw continuous-wave intensity recordings at 780 and 850 nm, sampled at 10 Hz, converted to SNIRF/BIDS from the PLOS ONE supporting dataset.",
+  "methods_description": "Continuous-wave fNIRS was acquired at 10 Hz with 780 nm and 850 nm wavelengths using a UCL NTS system, with 6 sources and 2 detectors forming 12 source-detector pairs per hemisphere. Recordings lasted about 6 to 8 minutes per infant. Text exports were converted to SNIRF without signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "infant"
     },
     {
@@ -31,9 +34,6 @@
     },
     {
       "term": "auditory processing"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "468da99e895b68e489c597c1d8b79e37ec08e3fe345ec325d3ea23c728752a42"
+  "source_hash": "1ab288927699224425756d9e0b3ab8633c151bd819cc1a8781fadf666de01b54"
 }
