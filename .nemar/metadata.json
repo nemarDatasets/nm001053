@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 6-month-old infants collected to examine whether neural sensitivity to vocal emotion relates to mother-infant relational experience. Data were acquired with a continuous-wave fNIRS system at two wavelengths over bilateral temporal regions, and are provided in BIDS/SNIRF format.",
-  "methods_description": "Continuous-wave fNIRS recorded with a UCL Biomedical Optics Research Laboratory NTS system at 10 Hz using 780 nm and 850 nm wavelengths. Each hemisphere had 6 sources and 2 detectors, giving 24 active source-detector pairs and 48 CW amplitude channels. Source text exports were converted to SNIRF.",
+  "description": "This fNIRS dataset contains recordings from 6-month-old infants exposed to vocal emotion stimuli, collected to examine whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. Continuous-wave fNIRS data were acquired over both hemispheres and converted to SNIRF/BIDS format from the original source text exports.",
+  "methods_description": "Data were recorded with a UCL Biomedical Optics Research Laboratory NTS continuous-wave fNIRS system at 10 Hz using 780 nm and 850 nm wavelengths. Each hemisphere had 6 sources and 2 detectors, giving 24 active source-detector pairs and 48 CW amplitude channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,13 @@
       "term": "vocal emotion"
     },
     {
-      "term": "mother-infant interaction"
+      "term": "mother-infant relationship"
     },
     {
-      "term": "auditory processing"
+      "term": "emotion processing"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -48,6 +51,11 @@
       "identifier": "https://nemar.org/dataset/nm001053",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0212205.s001",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -64,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "eab8f17ea732b93eab56e5b8419415ad7da87cb5cf868e117d18ecdd753d26bd"
+  "source_hash": "fca9bb7606103a3aba0378262d628e8d05b1c054e0b0cdf4d9040ac2465134da"
 }
