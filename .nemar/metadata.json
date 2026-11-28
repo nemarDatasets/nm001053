@@ -1,9 +1,38 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 6-month-old infants collected to examine whether neural sensitivity to vocal emotion relates to mother-infant relational experience. Data were acquired with a continuous-wave fNIRS system at two wavelengths over bilateral temporal regions, and are provided in BIDS/SNIRF format.",
+  "methods_description": "Continuous-wave fNIRS recorded with a UCL Biomedical Optics Research Laboratory NTS system at 10 Hz using 780 nm and 850 nm wavelengths. Each hemisphere had 6 sources and 2 detectors, giving 24 active source-detector pairs and 48 CW amplitude channels. Source text exports were converted to SNIRF.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Chen Zhao": {},
+    "Georgia Chronaki": {},
+    "Ingo Schiessl": {
+      "orcid": "0000-0001-9599-6194"
+    },
+    "Ming Wai Wan": {},
+    "Kathryn M. Abel": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "vocal emotion"
+    },
+    {
+      "term": "mother-infant interaction"
+    },
+    {
+      "term": "auditory processing"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1371/journal.pone.0212205",
@@ -21,14 +50,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "47.02 MB (30 files)"
   ],
@@ -38,40 +64,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 6-month-old infants listening to vocal emotion stimuli (angry, happy, neutral), collected to examine whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience (Zhao et al., PLOS ONE 2019). Data are provided in BIDS format with continuous-wave measurements at two wavelengths (780 and 850 nm) over bilateral regions. Note that trial-level emotion condition logs and the mapping between original participant IDs and the imed file IDs are not present in the source deposit; only recording-level sync markers are preserved. The original report describes 29 infants, while subject labels in the BIDS dataset run from sub-01 to sub-58 following the source filenames, so the label range should not be read as the participant count.",
-  "methods_description": "Recordings used a UCL Biomedical Optics Research Laboratory NTS continuous-wave fNIRS system sampling at 10 Hz with 780 nm and 850 nm wavelengths. Each hemisphere had 6 sources and 2 detectors, giving 24 active source-detector pairs and 48 CW amplitude channels across both wavelengths. Source text exports were converted to SNIRF.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "infant"
-    },
-    {
-      "term": "vocal emotion"
-    },
-    {
-      "term": "mother-infant relationship"
-    },
-    {
-      "term": "auditory processing"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Infant",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Emotions",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Mother-Child Relations",
-      "subject_scheme": "MeSH"
-    }
-  ],
-  "source_hash": "47a3590407c91659d18c65d335218346b5099509cca235266db7a97c9006a6b3"
+  "source_hash": "eab8f17ea732b93eab56e5b8419415ad7da87cb5cf868e117d18ecdd753d26bd"
 }
