@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 29 six-month-old infants, collected to examine whether infant neural sensitivity to vocal emotion (angry, happy, neutral) is associated with mother-infant relational experience. The data are raw continuous-wave intensity recordings at 780 and 850 nm, sampled at 10 Hz, converted to SNIRF/BIDS from the PLOS ONE supporting dataset.",
-  "methods_description": "Continuous-wave fNIRS was acquired at 10 Hz with 780 nm and 850 nm wavelengths using a UCL NTS system, with 6 sources and 2 detectors forming 12 source-detector pairs per hemisphere. Recordings lasted about 6 to 8 minutes per infant. Text exports were converted to SNIRF without signal processing.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 29 six-month-old infants, collected to examine whether neural sensitivity to vocal emotion (angry, happy, neutral) relates to mother-infant relational experience. This copy converts the raw continuous-wave intensity exports from a UCL NTS system to SNIRF, with BIDS metadata. Trial-by-trial emotion conditions are not included in the original release.",
+  "methods_description": "Continuous-wave fNIRS at 780 nm and 850 nm with 10 Hz sampling, using a UCL Biomedical Optics Research Laboratory system with 12 sources and 4 detectors forming 24 source-detector pairs. Each infant had one recording of about 6 to 8 minutes during a vocal emotion listening paradigm. Text exports were converted to SNIRF amplitude data without signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,9 +21,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "infant"
     },
     {
@@ -33,7 +30,10 @@
       "term": "mother-infant relationship"
     },
     {
-      "term": "auditory processing"
+      "term": "SNIRF"
+    },
+    {
+      "term": "emotion perception"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1ab288927699224425756d9e0b3ab8633c151bd819cc1a8781fadf666de01b54"
+  "source_hash": "6780b5b31cbc741071cfb51e60bf64fec6d5eb4051a9114c80662ef9c9c01c96"
 }
