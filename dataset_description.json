@@ -12,7 +12,8 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://figshare.com/collections/_/4416896"
+      "URL": "https://plos.figshare.com/articles/dataset/Dataset_/7778555",
+      "DOI": "doi:10.1371/journal.pone.0212205.s001"
     }
   ],
   "Version": "1.0.0",
