@@ -30,3 +30,6 @@ NEMAR BIDS-NIRS copy of a public data release (PLOS ONE supporting dataset, doi:
 
 - Text exports were written to SNIRF as continuous-wave amplitude (dataType 1). Two leading rows of one file (imed_01_2.txt) that did not form a complete four-row cycle were dropped. No signal processing.
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 29 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
