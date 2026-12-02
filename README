@@ -6,6 +6,17 @@ NEMAR BIDS-NIRS copy of a public data release (PLOS ONE supporting dataset, doi:
 
 - Raw continuous-wave intensity exports (text files imed_<n>_2.txt) from a UCL NTS system.
 
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The UK National Health Service ethics committee approved the study (ref: 15/NW/0684), and mothers provided consent for their infant's involvement. (Zhao et al. 2019, PLOS ONE, doi:10.1371/journal.pone.0212205, Methods; Europe PMC PMC6392422).
+
+
+## At a glance
+
+- 29 participant(s); 29 SNIRF recording(s); task(s): vocalemotion; device (sidecar): UCL Biomedical Optics Research Laboratory NTS; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+
 ## Contents of this copy
 
 - 29 recordings from 29 six-month-old infants, one each, about 6 to 8 minutes at 10 Hz. Subject numbers are the numbers in the source file names.
@@ -16,6 +27,11 @@ NEMAR BIDS-NIRS copy of a public data release (PLOS ONE supporting dataset, doi:
 - What the paper states: "applied with 780nm and 850nm continuous wavelengths and 10Hz sampling rate. Two detectors and 6 sources formed 12 source-detector pairs in each hemisphere" (system from the Biomedical Optics Research Laboratory, University College London).
 - IMPORTANT: the release has no description of its text-file format. Which column belongs to which source, which row to which detector, and which columns are 780 nm and which 850 nm were worked out by the converter from the file structure (four rows per 0.1 s sample read as four detectors; 24 column pairs read as source x wavelength; even columns as 780 nm, odd as 850 nm). This mapping is consistent with the paper's counts (12 sources, 4 detectors, 24 pairs, 2 wavelengths) but is NOT confirmed by the source. The wavelength assignment in particular should be checked before computing haemoglobin concentrations.
 - optodes.tsv coordinates are n/a. Units: raw intensity in device units; channels.tsv units are n/a.
+
+
+## Citation and contact
+
+Chen Zhao, Georgia Chronaki, Ingo Schiessl, Ming Wai Wan, Kathryn M. Abel. "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?". https://plos.figshare.com/articles/dataset/Is_infant_neural_sensitivity_to_vocal_emotion_associated_with_mother-infant_relational_experience_/7778555. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and licence
 
