@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 29 six-month-old infants listening to emotional vocal stimuli (angry, happy, neutral), collected to examine whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. Data are a BIDS/SNIRF conversion of the PLOS ONE supporting dataset, containing raw continuous-wave intensity recordings at 10 Hz.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a UCL Biomedical Optics Research Laboratory NTS system using 780 nm and 850 nm wavelengths at 10 Hz sampling, with 12 sources and 4 detectors forming 24 source-detector pairs. Each infant contributed one recording of about 6 to 8 minutes. Raw text exports were converted to SNIRF continuous-wave amplitude without signal processing.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 29 six-month-old infants who listened to vocal emotion stimuli (angry, happy, neutral). The study examined whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. This is a BIDS/SNIRF conversion of the PLOS ONE supporting dataset, with continuous-wave intensity data recorded at 780 and 850 nm and 10 Hz sampling.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a UCL Biomedical Optics Research Laboratory NTS system using 780 nm and 850 nm wavelengths at 10 Hz. The probe had 12 sources and 4 detectors, forming 24 source-detector pairs across both hemispheres. Each infant was recorded for about 6 to 8 minutes. Raw text exports were converted to SNIRF as continuous-wave amplitude data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,7 @@
       "term": "auditory processing"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -74,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9fb9a1dd588588ca4294209467b64ffad99d2d5a35f4903cb928934291a8c918"
+  "source_hash": "37b374b43dfbd58f4805bd5e63ccb8055a90f459753cef913fa47b43b3276bda"
 }
