@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "Raw fNIRS recordings from 29 six-month-old infants who listened to angry, happy and neutral vocalizations. The study examined whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. Data were converted to SNIRF from the anonymized PLOS ONE supplement, and trial-level emotion labels are not available.",
-  "methods_description": "Continuous-wave fNIRS was recorded at a nominal 10 Hz with an instrument built at the Biomedical Optics Research Laboratory, University College London. The converted data comprise 48 amplitude channels at 780 and 850 nm, with 12 source-detector pairs per hemisphere. Detector order, source assignments and wavelength order were inferred during conversion.",
+  "description": "Raw fNIRS recordings from 29 six-month-old infants who listened to angry, happy and neutral vocalizations, converted to SNIRF from the anonymized PLOS ONE supplementary dataset. The study examined whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. The dataset contains continuous intensity recordings at 10 Hz with 48 amplitude channels at 780 and 850 nm, without trial-level emotion labels.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz using a system built by the Biomedical Optics Research Laboratory at University College London, while infants listened to emotional vocalizations. The supplement's intensity text exports were converted to SNIRF, retaining 12 source-detector pairs per hemisphere at two wavelengths (780 and 850 nm), without filtering or averaging.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,12 @@
       "term": "mother-infant interaction"
     },
     {
-      "term": "auditory processing"
+      "term": "SNIRF"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -74,5 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6bc7c1ea9a17c14364bd08a648423268b74582ec1fd28ee78d9cdf6367dbfbce"
+  "source_hash": "9d469ec37e1099dbd39e119e841e57fd13ad0523fc83ac3670fa5d408b564a8b"
 }
