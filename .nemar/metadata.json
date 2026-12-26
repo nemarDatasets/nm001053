@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "Raw fNIRS recordings from 29 six-month-old infants listening to angry, happy and neutral vocal emotion, collected to examine whether infant neural sensitivity to vocal emotion relates to mother-infant relational experience. The dataset is a BIDS conversion of the anonymized PLOS ONE supplementary intensity exports, with one continuous SNIRF recording per infant. Detector and wavelength assignments are inferred, and trial-level emotion labels and optode coordinates are unavailable.",
-  "methods_description": "Continuous-wave fNIRS was recorded at a 10 Hz nominal rate with a system built by the Biomedical Optics Research Laboratory at University College London. The converted data hold 48 amplitude channels (12 source-detector pairs per hemisphere at 780 and 850 nm). Continuous intensities were retained without filtering or averaging.",
+  "description": "Raw fNIRS recordings from 29 six-month-old infants listening to angry, happy and neutral vocal emotion, collected to examine whether infant neural sensitivity to vocal emotion relates to mother-infant relational experience. The data were converted to BIDS SNIRF format from the anonymized PLOS ONE supplementary dataset. They include 48 amplitude channels per recording at 780 and 850 nm, with documented limitations in channel mapping, event labels and weak detector signals.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with a system built by the Biomedical Optics Research Laboratory at University College London. Intensity exports were converted to SNIRF with 12 source-detector pairs per hemisphere at two wavelengths (780 and 850 nm), yielding 48 channels. Detector order, source assignments and wavelength order were inferred during conversion. Channels with very weak signal were marked bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
