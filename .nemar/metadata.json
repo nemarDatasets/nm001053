@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "A raw fNIRS dataset of continuous SNIRF recordings from 29 six-month-old infants who listened to angry, happy and neutral vocalizations. It was collected to examine whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. The data were converted from the anonymized PLOS ONE supplement and cover the final analysed sample only.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a system built by the Biomedical Optics Research Laboratory at University College London. Acquisition was at a nominal 10 Hz, with 12 source-detector pairs per hemisphere at 780 and 850 nm, giving 48 amplitude channels. Infants listened to angry, happy and neutral vocalizations. The supplement's intensity exports were converted to SNIRF without filtering or averaging. Detector order, source assignment and wavelength order were inferred during conversion.",
+  "description": "Raw fNIRS recordings from 29 six-month-old infants who listened to angry, happy and neutral vocalizations. The study examined whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. Data were converted to SNIRF from the anonymized PLOS ONE supplement, and trial-level emotion labels are not available.",
+  "methods_description": "Continuous-wave fNIRS was recorded at a nominal 10 Hz with an instrument built at the Biomedical Optics Research Laboratory, University College London. The converted data comprise 48 amplitude channels at 780 and 850 nm, with 12 source-detector pairs per hemisphere. Detector order, source assignments and wavelength order were inferred during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "005e3171b5a6db22adacd3c8524fe7c2c46b241aa9188a6dd214ab9636e354ab"
+  "source_hash": "6bc7c1ea9a17c14364bd08a648423268b74582ec1fd28ee78d9cdf6367dbfbce"
 }
