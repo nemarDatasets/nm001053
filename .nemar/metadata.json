@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "Raw fNIRS recordings from 29 six-month-old infants who listened to angry, happy and neutral vocal emotion stimuli, converted to SNIRF from the anonymized PLOS ONE supplement. The data were collected to examine whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. The conversion keeps continuous intensities at 780 and 850 nm across 48 channels. Trial-level emotion labels, optode coordinates and maternal interaction ratings are not included.",
-  "methods_description": "Continuous-wave fNIRS was recorded at a nominal 10 Hz with a system built by the Biomedical Optics Research Laboratory at University College London, while infants listened to vocalizations. Intensity text exports were converted to SNIRF, retaining 12 source-detector pairs per hemisphere at 780 and 850 nm (48 channels) without filtering or averaging. Detector order, source assignments and wavelength order were inferred during conversion.",
+  "description": "A raw fNIRS dataset of continuous SNIRF recordings from 29 six-month-old infants who listened to angry, happy and neutral vocalizations. It was collected to examine whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. The data were converted from the anonymized PLOS ONE supplement and cover the final analysed sample only.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a system built by the Biomedical Optics Research Laboratory at University College London. Acquisition was at a nominal 10 Hz, with 12 source-detector pairs per hemisphere at 780 and 850 nm, giving 48 amplitude channels. Infants listened to angry, happy and neutral vocalizations. The supplement's intensity exports were converted to SNIRF without filtering or averaging. Detector order, source assignment and wavelength order were inferred during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,10 @@
       "term": "mother-infant interaction"
     },
     {
-      "term": "SNIRF"
+      "term": "auditory processing"
     },
     {
-      "term": "auditory processing"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ebae0adcfcbf837c69fef98d4030f9f72ed660125c2128d954d8ffa59502f543"
+  "source_hash": "005e3171b5a6db22adacd3c8524fe7c2c46b241aa9188a6dd214ab9636e354ab"
 }
