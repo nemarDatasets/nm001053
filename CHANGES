@@ -1,21 +1,28 @@
-1.0.5 2026-12-15
+1.0.6	2026-12-26
+  - Add the NeuralReport quality report and document irregular sample timing.
+  - Document the 29 current SNIRF files and the 29 earlier objects replaced during the optode correction. Recording files are unchanged.
+  - Pin PLOS supplement 10.1371/journal.pone.0212205.s001 (Figshare version 1), identify exclusions and quote the study approval.
+  - Clarify instrument provenance and synchronization codes, describe participant labels and include the CC BY 4.0 license.
+
+1.0.5	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.4 2026-12-02
+1.0.4	2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-02
+1.0.3	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-28
+1.0.2	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.1 2026-11-28
+1.0.1	2026-11-28
   - README rewritten from the source. The channel, detector and wavelength mapping is now described as the converter's interpretation of an undocumented text export, not as a fact from the source.
   - ReferencesAndLinks completed with the supporting-dataset DOI.
-1.0.0 2026-11-27 Initial BIDS conversion of UCL-NTS text exports to SNIRF.
+1.0.0	2026-11-27
+  - Initial BIDS conversion of UCL-NTS text exports to SNIRF.

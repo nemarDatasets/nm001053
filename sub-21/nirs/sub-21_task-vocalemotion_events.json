@@ -4,13 +4,13 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "The synchronization marker has no documented duration.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Synchronization marker named by its numeric value. It does not identify a vocal emotion."
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Numeric synchronization code in the intensity export."
   }
 }
