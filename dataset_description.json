@@ -4,7 +4,6 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)",
     "Chen Zhao",
     "Georgia Chronaki",
     "Ingo Schiessl",
@@ -18,7 +17,7 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "EthicsApprovals": [
     "The UK National Health Service ethics committee approved the study (ref: 15/NW/0684), and mothers provided consent for their infant’s involvement."
   ],
