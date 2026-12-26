@@ -1,49 +1,49 @@
-name	type	source	detector	wavelength_nominal	units	status
-S1_D1 780	NIRSCWAMPLITUDE	S1	D1	780.0	n/a	good
-S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	good
-S2_D1 780	NIRSCWAMPLITUDE	S2	D1	780.0	n/a	good
-S2_D1 850	NIRSCWAMPLITUDE	S2	D1	850.0	n/a	good
-S3_D1 780	NIRSCWAMPLITUDE	S3	D1	780.0	n/a	good
-S3_D1 850	NIRSCWAMPLITUDE	S3	D1	850.0	n/a	good
-S4_D1 780	NIRSCWAMPLITUDE	S4	D1	780.0	n/a	good
-S4_D1 850	NIRSCWAMPLITUDE	S4	D1	850.0	n/a	good
-S5_D1 780	NIRSCWAMPLITUDE	S5	D1	780.0	n/a	good
-S5_D1 850	NIRSCWAMPLITUDE	S5	D1	850.0	n/a	good
-S6_D1 780	NIRSCWAMPLITUDE	S6	D1	780.0	n/a	good
-S6_D1 850	NIRSCWAMPLITUDE	S6	D1	850.0	n/a	good
-S1_D2 780	NIRSCWAMPLITUDE	S1	D2	780.0	n/a	good
-S1_D2 850	NIRSCWAMPLITUDE	S1	D2	850.0	n/a	good
-S2_D2 780	NIRSCWAMPLITUDE	S2	D2	780.0	n/a	good
-S2_D2 850	NIRSCWAMPLITUDE	S2	D2	850.0	n/a	good
-S3_D2 780	NIRSCWAMPLITUDE	S3	D2	780.0	n/a	good
-S3_D2 850	NIRSCWAMPLITUDE	S3	D2	850.0	n/a	good
-S4_D2 780	NIRSCWAMPLITUDE	S4	D2	780.0	n/a	good
-S4_D2 850	NIRSCWAMPLITUDE	S4	D2	850.0	n/a	good
-S5_D2 780	NIRSCWAMPLITUDE	S5	D2	780.0	n/a	good
-S5_D2 850	NIRSCWAMPLITUDE	S5	D2	850.0	n/a	good
-S6_D2 780	NIRSCWAMPLITUDE	S6	D2	780.0	n/a	good
-S6_D2 850	NIRSCWAMPLITUDE	S6	D2	850.0	n/a	good
-S7_D3 780	NIRSCWAMPLITUDE	S7	D3	780.0	n/a	good
-S7_D3 850	NIRSCWAMPLITUDE	S7	D3	850.0	n/a	good
-S8_D3 780	NIRSCWAMPLITUDE	S8	D3	780.0	n/a	good
-S8_D3 850	NIRSCWAMPLITUDE	S8	D3	850.0	n/a	good
-S9_D3 780	NIRSCWAMPLITUDE	S9	D3	780.0	n/a	good
-S9_D3 850	NIRSCWAMPLITUDE	S9	D3	850.0	n/a	good
-S10_D3 780	NIRSCWAMPLITUDE	S10	D3	780.0	n/a	good
-S10_D3 850	NIRSCWAMPLITUDE	S10	D3	850.0	n/a	good
-S11_D3 780	NIRSCWAMPLITUDE	S11	D3	780.0	n/a	good
-S11_D3 850	NIRSCWAMPLITUDE	S11	D3	850.0	n/a	good
-S12_D3 780	NIRSCWAMPLITUDE	S12	D3	780.0	n/a	good
-S12_D3 850	NIRSCWAMPLITUDE	S12	D3	850.0	n/a	good
-S7_D4 780	NIRSCWAMPLITUDE	S7	D4	780.0	n/a	good
-S7_D4 850	NIRSCWAMPLITUDE	S7	D4	850.0	n/a	good
-S8_D4 780	NIRSCWAMPLITUDE	S8	D4	780.0	n/a	good
-S8_D4 850	NIRSCWAMPLITUDE	S8	D4	850.0	n/a	good
-S9_D4 780	NIRSCWAMPLITUDE	S9	D4	780.0	n/a	good
-S9_D4 850	NIRSCWAMPLITUDE	S9	D4	850.0	n/a	good
-S10_D4 780	NIRSCWAMPLITUDE	S10	D4	780.0	n/a	good
-S10_D4 850	NIRSCWAMPLITUDE	S10	D4	850.0	n/a	good
-S11_D4 780	NIRSCWAMPLITUDE	S11	D4	780.0	n/a	good
-S11_D4 850	NIRSCWAMPLITUDE	S11	D4	850.0	n/a	good
-S12_D4 780	NIRSCWAMPLITUDE	S12	D4	780.0	n/a	good
-S12_D4 850	NIRSCWAMPLITUDE	S12	D4	850.0	n/a	good
+name	type	source	detector	wavelength_nominal	units	status	status_description
+S1_D1 780	NIRSCWAMPLITUDE	S1	D1	780.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S2_D1 780	NIRSCWAMPLITUDE	S2	D1	780.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S2_D1 850	NIRSCWAMPLITUDE	S2	D1	850.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S3_D1 780	NIRSCWAMPLITUDE	S3	D1	780.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S3_D1 850	NIRSCWAMPLITUDE	S3	D1	850.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S4_D1 780	NIRSCWAMPLITUDE	S4	D1	780.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S4_D1 850	NIRSCWAMPLITUDE	S4	D1	850.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S5_D1 780	NIRSCWAMPLITUDE	S5	D1	780.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S5_D1 850	NIRSCWAMPLITUDE	S5	D1	850.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S6_D1 780	NIRSCWAMPLITUDE	S6	D1	780.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S6_D1 850	NIRSCWAMPLITUDE	S6	D1	850.0	n/a	bad	no usable signal: intensity below 2% and variation below 1% of the median channel
+S1_D2 780	NIRSCWAMPLITUDE	S1	D2	780.0	n/a	good	n/a
+S1_D2 850	NIRSCWAMPLITUDE	S1	D2	850.0	n/a	good	n/a
+S2_D2 780	NIRSCWAMPLITUDE	S2	D2	780.0	n/a	good	n/a
+S2_D2 850	NIRSCWAMPLITUDE	S2	D2	850.0	n/a	good	n/a
+S3_D2 780	NIRSCWAMPLITUDE	S3	D2	780.0	n/a	good	n/a
+S3_D2 850	NIRSCWAMPLITUDE	S3	D2	850.0	n/a	good	n/a
+S4_D2 780	NIRSCWAMPLITUDE	S4	D2	780.0	n/a	good	n/a
+S4_D2 850	NIRSCWAMPLITUDE	S4	D2	850.0	n/a	good	n/a
+S5_D2 780	NIRSCWAMPLITUDE	S5	D2	780.0	n/a	good	n/a
+S5_D2 850	NIRSCWAMPLITUDE	S5	D2	850.0	n/a	good	n/a
+S6_D2 780	NIRSCWAMPLITUDE	S6	D2	780.0	n/a	good	n/a
+S6_D2 850	NIRSCWAMPLITUDE	S6	D2	850.0	n/a	good	n/a
+S7_D3 780	NIRSCWAMPLITUDE	S7	D3	780.0	n/a	good	n/a
+S7_D3 850	NIRSCWAMPLITUDE	S7	D3	850.0	n/a	good	n/a
+S8_D3 780	NIRSCWAMPLITUDE	S8	D3	780.0	n/a	good	n/a
+S8_D3 850	NIRSCWAMPLITUDE	S8	D3	850.0	n/a	good	n/a
+S9_D3 780	NIRSCWAMPLITUDE	S9	D3	780.0	n/a	good	n/a
+S9_D3 850	NIRSCWAMPLITUDE	S9	D3	850.0	n/a	good	n/a
+S10_D3 780	NIRSCWAMPLITUDE	S10	D3	780.0	n/a	good	n/a
+S10_D3 850	NIRSCWAMPLITUDE	S10	D3	850.0	n/a	good	n/a
+S11_D3 780	NIRSCWAMPLITUDE	S11	D3	780.0	n/a	good	n/a
+S11_D3 850	NIRSCWAMPLITUDE	S11	D3	850.0	n/a	good	n/a
+S12_D3 780	NIRSCWAMPLITUDE	S12	D3	780.0	n/a	good	n/a
+S12_D3 850	NIRSCWAMPLITUDE	S12	D3	850.0	n/a	good	n/a
+S7_D4 780	NIRSCWAMPLITUDE	S7	D4	780.0	n/a	good	n/a
+S7_D4 850	NIRSCWAMPLITUDE	S7	D4	850.0	n/a	good	n/a
+S8_D4 780	NIRSCWAMPLITUDE	S8	D4	780.0	n/a	good	n/a
+S8_D4 850	NIRSCWAMPLITUDE	S8	D4	850.0	n/a	good	n/a
+S9_D4 780	NIRSCWAMPLITUDE	S9	D4	780.0	n/a	good	n/a
+S9_D4 850	NIRSCWAMPLITUDE	S9	D4	850.0	n/a	good	n/a
+S10_D4 780	NIRSCWAMPLITUDE	S10	D4	780.0	n/a	good	n/a
+S10_D4 850	NIRSCWAMPLITUDE	S10	D4	850.0	n/a	good	n/a
+S11_D4 780	NIRSCWAMPLITUDE	S11	D4	780.0	n/a	good	n/a
+S11_D4 850	NIRSCWAMPLITUDE	S11	D4	850.0	n/a	good	n/a
+S12_D4 780	NIRSCWAMPLITUDE	S12	D4	780.0	n/a	good	n/a
+S12_D4 850	NIRSCWAMPLITUDE	S12	D4	850.0	n/a	good	n/a

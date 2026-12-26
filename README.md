@@ -20,6 +20,12 @@ The converter treated four rows per sample as four detectors and the 24 intensit
 
 Two leading rows in one export formed an incomplete cycle and were omitted. The conversion retained continuous intensities without filtering or averaging. Acquisition date and clock time are replaced by placeholders.
 
+### Weak channels
+
+We compared the median intensity and the variation (standard deviation) of each channel with the median channel of the same recording. In `sub-08` and `sub-36`, all 12 channels of detector D1 have less than 2% of the typical intensity and less than 1% of the typical variation. The same holds for S11_D3 780 in `sub-10`. These 25 channels are marked `bad`, with the reason in the channel tables.
+
+Detector D1 also received little light in ten more infants: `sub-03`, `sub-05`, `sub-07`, `sub-10`, `sub-15`, `sub-16`, `sub-23`, `sub-26`, `sub-29` and `sub-49`. There, between 3 and 12 of its 12 channels have less than 2% of the typical intensity. Four more D3 channels in `sub-10`, and six D4 channels and one D1 channel in `sub-37`, are as weak. In S7_D3 780 and S12_D3 850 of `sub-10` and in all D1 channels of `sub-23`, the variation is below 1% as well. These channels are not marked, so check them before use.
+
 ## Recording revisions
 
 The current tree contains 29 SNIRF files. The initial commit referenced 29 earlier objects for the same recordings. The optode correction replaced zero coordinates with NaN, changing all 29 file hashes. The older objects remain referenced by Git history and do not represent additional participants or sessions.
