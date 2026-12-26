@@ -2,17 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "Raw fNIRS recordings from 29 six-month-old infants who listened to angry, happy and neutral vocalizations, converted to SNIRF from the anonymized PLOS ONE supplementary dataset. The study examined whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. The dataset contains continuous intensity recordings at 10 Hz with 48 amplitude channels at 780 and 850 nm, without trial-level emotion labels.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz using a system built by the Biomedical Optics Research Laboratory at University College London, while infants listened to emotional vocalizations. The supplement's intensity text exports were converted to SNIRF, retaining 12 source-detector pairs per hemisphere at two wavelengths (780 and 850 nm), without filtering or averaging.",
+  "description": "Raw fNIRS recordings from 29 six-month-old infants who listened to angry, happy and neutral vocalizations. The study asked whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. The data were converted to SNIRF from the anonymized PLOS ONE supplement. They contain 48 continuous-wave amplitude channels at 780 and 850 nm per recording. Trial-level emotion labels and optode coordinates are unavailable.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with a system built by the Biomedical Optics Research Laboratory at University College London. Infants listened to emotional vocalizations. The supplement's intensity text exports were converted to SNIRF, retaining 12 source-detector pairs per hemisphere at 780 and 850 nm. Channels with very weak signal were marked as bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": [
-    "Chen Zhao",
-    "Georgia Chronaki",
-    "Ingo Schiessl",
-    "Ming Wai Wan",
-    "Kathryn M. Abel"
-  ],
   "keywords": [
     {
       "term": "fNIRS"
@@ -24,15 +17,13 @@
       "term": "vocal emotion"
     },
     {
-      "term": "mother-infant interaction"
+      "term": "mother-infant relationship"
+    },
+    {
+      "term": "auditory perception"
     },
     {
       "term": "SNIRF"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -73,5 +64,14 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "9d469ec37e1099dbd39e119e841e57fd13ad0523fc83ac3670fa5d408b564a8b"
+  "authors": {
+    "Chen Zhao": {},
+    "Georgia Chronaki": {},
+    "Ingo Schiessl": {
+      "orcid": "0000-0001-9599-6194"
+    },
+    "Ming Wai Wan": {},
+    "Kathryn M. Abel": {}
+  },
+  "source_hash": "a6048dbe9095c77539b181a8f5db8f478342c1cc6fa66877e710bf59442d9e58"
 }
