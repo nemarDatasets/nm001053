@@ -4,7 +4,7 @@ This raw fNIRS dataset contains one continuous SNIRF recording per infant in the
 
 ## Source
 
-Chen Zhao, Georgia Chronaki, Ingo Schiessl, Ming Wai Wan and Kathryn M. Abel (2019). S1 File, “Dataset.”, [Figshare version 1](https://plos.figshare.com/articles/dataset/Is_infant_neural_sensitivity_to_vocal_emotion_associated_with_mother-infant_relational_experience_/7778555/1), [DOI 10.1371/journal.pone.0212205.s001](https://doi.org/10.1371/journal.pone.0212205.s001). The supplement is licensed under CC BY 4.0. See LICENSE for the terms.
+Chen Zhao, Georgia Chronaki, Ingo Schiessl, Ming Wai Wan and Kathryn M. Abel (2019). S1 File, “Dataset.”, [Figshare version 1](https://plos.figshare.com/articles/dataset/Is_infant_neural_sensitivity_to_vocal_emotion_associated_with_mother-infant_relational_experience_/7778555/1), [DOI 10.1371/journal.pone.0212205.s001](https://doi.org/10.1371/journal.pone.0212205.s001). The supplement is licensed under Creative Commons Attribution 4.0 International (CC-BY-4.0). See LICENSE for the terms.
 
 The [study](https://doi.org/10.1371/journal.pone.0212205) reports that 40 infants participated and 11 did not meet the minimum usable trial count because of motion. The supplement provides recordings for the final sample only.
 

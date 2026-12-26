@@ -1,8 +1,11 @@
+1.0.7	2026-12-26
+  - Use the exact SPDX identifier CC-BY-4.0 in the change log and README for the PLOS supplement.
+
 1.0.6	2026-12-26
   - Add the NeuralReport quality report and document irregular sample timing.
   - Document the 29 current SNIRF files and the 29 earlier objects replaced during the optode correction. Recording files are unchanged.
   - Pin PLOS supplement 10.1371/journal.pone.0212205.s001 (Figshare version 1), identify exclusions and quote the study approval.
-  - Clarify instrument provenance and synchronization codes, describe participant labels and include the CC BY 4.0 license.
+  - Clarify instrument provenance and synchronization codes, describe participant labels and include the CC-BY-4.0 license.
 
 1.0.5	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
