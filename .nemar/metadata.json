@@ -6,16 +6,13 @@
   "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz using a system built by the Biomedical Optics Research Laboratory at University College London, while infants listened to emotional vocalizations. The supplement's intensity text exports were converted to SNIRF, retaining 12 source-detector pairs per hemisphere at two wavelengths (780 and 850 nm), without filtering or averaging.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {},
-    "Chen Zhao": {},
-    "Georgia Chronaki": {},
-    "Ingo Schiessl": {
-      "orcid": "0000-0001-9599-6194"
-    },
-    "Ming Wai Wan": {},
-    "Kathryn M. Abel": {}
-  },
+  "authors": [
+    "Chen Zhao",
+    "Georgia Chronaki",
+    "Ingo Schiessl",
+    "Ming Wai Wan",
+    "Kathryn M. Abel"
+  ],
   "keywords": [
     {
       "term": "fNIRS"
