@@ -27,3 +27,10 @@ The current tree contains 29 SNIRF files. The initial commit referenced 29 earli
 ## Ethics
 
 The Methods section of the study states “The UK National Health Service ethics committee approved the study (ref: 15/NW/0684), and mothers provided consent for their infant’s involvement.”
+
+## Directory Layout
+
+This repository follows standard BIDS organization:
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `README`, `CHANGES`, `LICENSE`
+- `sub-*/nirs/` containing the 29 live `.snirf` recordings and sidecar JSON/TSV files
+- `derivatives/neuralreport/` containing the regular-Git QC report

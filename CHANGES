@@ -1,3 +1,6 @@
+1.0.8 2026-12-26
+	- Added Directory Layout section to README and aligned Authors with .nemar/metadata.json.
+
 1.0.7	2026-12-26
   - Use the exact SPDX identifier CC-BY-4.0 in the change log and README for the PLOS supplement.
 
