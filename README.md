@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001053-blue)](https://doi.org/10.82901/nemar.nm001053)
+
 # Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?
 
 This raw fNIRS dataset contains one continuous SNIRF recording per infant in the final sample of 29 six-month-olds. All 29 intensity exports from the anonymized PLOS supplement were converted. The ZIP and original text files are omitted to avoid duplicating the signals. The maternal interaction ratings workbook (MACI.xlsx) is outside this recording subset. The separately restricted mother–infant videos are excluded.
