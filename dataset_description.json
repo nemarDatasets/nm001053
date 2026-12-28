@@ -25,5 +25,6 @@
     "https://doi.org/10.1371/journal.pone.0212205.s001",
     "https://doi.org/10.1371/journal.pone.0212205"
   ],
-  "HowToAcknowledge": "Please cite the paper and its supporting dataset (doi:10.1371/journal.pone.0212205; doi:10.1371/journal.pone.0212205.s001)."
+  "HowToAcknowledge": "Please cite the paper and its supporting dataset (doi:10.1371/journal.pone.0212205; doi:10.1371/journal.pone.0212205.s001).",
+  "DatasetDOI": "10.82901/nemar.nm001053"
 }
