@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is infant neural sensitivity to vocal emotion associated with mother-infant relational experience?",
-  "description": "Raw fNIRS recordings from 29 six-month-old infants listening to angry, happy and neutral vocal emotion, collected to examine whether infant neural sensitivity to vocal emotion relates to mother-infant relational experience. The data were converted to BIDS SNIRF format from the anonymized PLOS ONE supplementary dataset. They include 48 amplitude channels per recording at 780 and 850 nm, with documented limitations in channel mapping, event labels and weak detector signals.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with a system built by the Biomedical Optics Research Laboratory at University College London. Intensity exports were converted to SNIRF with 12 source-detector pairs per hemisphere at two wavelengths (780 and 850 nm), yielding 48 channels. Detector order, source assignments and wavelength order were inferred during conversion. Channels with very weak signal were marked bad.",
+  "description": "Raw fNIRS recordings from 29 six-month-old infants who listened to angry, happy and neutral vocal emotion sounds. The study asked whether infant neural sensitivity to vocal emotion is associated with mother-infant relational experience. The dataset provides one continuous SNIRF recording per infant, converted from the anonymized PLOS supplement, with 48 amplitude channels at 780 and 850 nm sampled at 10 Hz.",
+  "methods_description": "Data were recorded with a continuous-wave fNIRS system built by the Biomedical Optics Research Laboratory at University College London, with a nominal sampling rate of 10 Hz. Supplement intensity exports were converted to SNIRF, retaining 12 source-detector pairs per hemisphere at 780 and 850 nm. Channel quality was checked by comparing median intensity and variation with the median channel of each recording, and weak channels were marked as bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "vocal emotion"
     },
     {
-      "term": "mother-infant interaction"
+      "term": "mother-infant relationship"
     },
     {
       "term": "auditory processing"
@@ -63,7 +63,7 @@
     "nirs"
   ],
   "sizes": [
-    "94.05 MB (59 files)"
+    "47.02 MB (30 files)"
   ],
   "formats": [
     ".html",
@@ -73,5 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a6048dbe9095c77539b181a8f5db8f478342c1cc6fa66877e710bf59442d9e58"
+  "source_hash": "49dd806d6451dd89de070929a24ced000135ed3afe37fce58c26174432a6fd71"
 }
